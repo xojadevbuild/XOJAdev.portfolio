@@ -1,9 +1,9 @@
 export const XOJA_CONFIG = {
   brand: 'XOJA',
-  handle: '@xoja_dev',
+  handle: '@xojadev',
   email: 'xojadev.work@gmail.com',
   github: 'https://github.com/xojadevbuild',
-  telegram: 'https://t.me/xoja_dev',
+  telegram: 'https://t.me/xojadev',
 };
 
 export const COPY = {
